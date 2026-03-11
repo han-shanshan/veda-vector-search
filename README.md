@@ -28,17 +28,3 @@ pip install -r requirements_cpu.txt
 
 /third_party/hnswlib_custom     
 pip install --no-build-isolation -e .
-
-  -DFAISS_ENABLE_GPU=OFF \
-  -DFAISS_ENABLE_PYTHON=ON \
-  -DBUILD_TESTING=ON \
-  -DBUILD_SHARED_LIBS=ON \
-  -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_INSTALL_PREFIX="$FAISS_PREFIX" \
-  -DPython_EXECUTABLE="$(which python)"
-
-#### 3) build (actually compile everything)
-cmake --build build -j"$(nproc)"
-
-# 4) install (copies headers & libs into $FAISS_PREFIX)
-cmake --install build
