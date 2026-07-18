@@ -21,7 +21,7 @@ pip install --no-build-isolation --editable .
 
 ## Datasets
 
-### [SIFT-1M](http://corpus-texmex.irisa.fr/)
+### SIFT-1M
 
 SIFT-1M is an approximate-nearest-neighbor benchmark containing one million 128-dimensional SIFT image descriptors, 10,000 query vectors, and 100,000 learning vectors. The vectors are stored in `fvecs` format. Its published ground truth gives the 100 nearest base vectors for every query, ordered by squared Euclidean distance.
 
@@ -29,7 +29,7 @@ SIFT-1M is an approximate-nearest-neighbor benchmark containing one million 128-
 
 PAPER comes from the experiments for the [NHQ hybrid-query framework](https://github.com/YujianFu97/NHQ). It contains 2,029,997 200-dimensional embeddings extracted from an academic-paper corpus and 10,000 query vectors. The source corpus also provides affiliation, topic, and publication attributes, although VEDA replaces those attributes with its own access-control workload.
 
-### [Amazon Books Reviews (AMZN)](https://www.kaggle.com/datasets/mohamedbakhet/amazon-books-reviews)
+### Amazon Books Reviews (AMZN)
 
 AMZN contains approximately three million Amazon reviews covering 212,404 unique books. It is distributed as `books_data.csv`, which includes metadata such as titles, descriptions, authors, publishers, publication dates, and categories, and `Books_rating.csv`, which includes user profiles, ratings, helpfulness votes, review summaries, and review text. VEDA represents each book as a 384-dimensional text embedding.
 
